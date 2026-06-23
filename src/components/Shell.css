@@ -1,0 +1,65 @@
+.shell { min-height: 100vh; display: flex; flex-direction: column; }
+
+.topbar {
+  display: flex; align-items: center; gap: 28px;
+  padding: 0 32px; height: 64px;
+  border-bottom: 1px solid var(--line);
+  background: rgba(14,18,16,0.7);
+  backdrop-filter: blur(10px);
+  position: sticky; top: 0; z-index: 50;
+}
+
+.brand { display: flex; align-items: center; gap: 10px; }
+.brand-mark {
+  font-family: var(--serif); font-size: 26px; font-weight: 600;
+  color: var(--gold); line-height: 1;
+}
+.brand-text { display: flex; flex-direction: column; line-height: 1.1; }
+.brand-name { font-family: var(--serif); font-size: 18px; font-weight: 600; color: var(--paper); letter-spacing: 0.3px; }
+.brand-sub  { font-size: 10px; color: var(--paper-faint); text-transform: uppercase; letter-spacing: 1.6px; font-family: var(--mono); }
+
+.topnav { display: flex; gap: 4px; margin-left: 12px; }
+.tlink {
+  text-decoration: none; color: var(--paper-dim);
+  font-size: 13.5px; font-weight: 500;
+  padding: 8px 14px; border-radius: var(--r-sm);
+  transition: all .15s;
+  font-family: var(--sans);
+}
+.tlink:hover { color: var(--paper); background: var(--panel-2); }
+.tlink.active { color: var(--gold); background: var(--gold-dim); }
+
+.live-pill {
+  margin-left: auto;
+  display: flex; align-items: center; gap: 7px;
+  font-size: 12px; color: var(--paper-dim);
+  font-family: var(--mono);
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  padding: 6px 13px; border-radius: 20px;
+  white-space: nowrap;
+}
+.dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
+.dot.on  { background: var(--gain); box-shadow: 0 0 8px var(--gain); }
+.dot.off { background: var(--loss); }
+.live-time { color: var(--paper-faint); }
+
+.shell-body { flex: 1; }
+
+.toast {
+  position: fixed; bottom: 28px; left: 50%; transform: translateX(-50%);
+  background: var(--panel-2); border: 1px solid var(--line-hi);
+  color: var(--paper); padding: 11px 22px; border-radius: 30px;
+  font-size: 13px; font-family: var(--mono);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.5);
+  z-index: 999;
+}
+
+@media (max-width: 760px) {
+  .topbar { padding: 0 16px; gap: 14px; }
+  .brand-sub { display: none; }
+  .topnav { gap: 0; }
+  .tlink { padding: 8px 10px; font-size: 12.5px; }
+  .live-pill { padding: 6px 9px; }
+  .live-time { display: none; }
+}

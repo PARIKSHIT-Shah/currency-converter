@@ -1,0 +1,36 @@
+.converter-page { max-width: 640px; }
+
+.conv-card { display: flex; flex-direction: column; gap: 22px; padding: 28px; }
+
+.conv-row { display: flex; align-items: flex-end; gap: 10px; flex-wrap: wrap; }
+.conv-field { display: flex; flex-direction: column; gap: 6px; flex: 1; min-width: 110px; }
+.conv-field label { font-size: 11px; color: var(--paper-faint); text-transform: uppercase; letter-spacing: 0.8px; font-family: var(--mono); }
+.conv-field select, .conv-field input { padding: 11px 12px; font-size: 14px; border-radius: var(--r-sm); width: 100%; }
+.conv-amount { font-family: var(--mono); font-size: 16px; }
+
+.conv-swap {
+  background: var(--panel-2); border: 1px solid var(--line-hi);
+  color: var(--gold); width: 40px; height: 40px; border-radius: 50%;
+  font-size: 16px; flex-shrink: 0; transition: all .15s;
+  margin-bottom: 1px;
+}
+.conv-swap:hover { background: var(--gold-dim); transform: rotate(180deg); }
+
+.conv-result {
+  display: flex; align-items: baseline; gap: 10px;
+  padding: 22px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+}
+.conv-result-amount { font-size: 44px; font-weight: 600; color: var(--gain); line-height: 1; }
+.conv-result-code { font-family: var(--mono); font-size: 16px; color: var(--paper-dim); font-weight: 500; }
+.conv-result-placeholder { color: var(--paper-faint); font-size: 15px; }
+
+.conv-unit-rate { font-size: 12.5px; color: var(--paper-faint); }
+
+.conv-track-btn {
+  background: var(--gold-dim); border: 1px solid rgba(212,168,67,0.3);
+  color: var(--gold); padding: 12px; border-radius: var(--r-sm);
+  font-size: 13.5px; font-weight: 600; transition: background .15s;
+}
+.conv-track-btn:hover { background: rgba(212,168,67,0.22); }
+
+.conv-hint { margin-top: 16px; font-size: 12.5px; color: var(--paper-faint); text-align: center; }
