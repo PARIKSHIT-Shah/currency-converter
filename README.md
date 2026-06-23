@@ -15,14 +15,9 @@ A currency tracker styled like a banker's ledger / airport split-flap board. Sho
 - **Persistence** — watchlist saved to `localStorage`, survives refresh
 
 ---
-
 ## 🚀 Quick Start
-
-
 Opens **http://localhost:3000**
-
 No backend, no database, no `.env` needed — it's 100% frontend.
-
 ---
 
 ## 🗂 Project Structure
